@@ -53,6 +53,12 @@ a{color:var(--green)}
 .hero .points li{padding-left:24px;position:relative;margin-bottom:4px}
 .hero .points li::before{content:"";position:absolute;left:3px;top:.6em;width:6px;height:11px;border:solid var(--green);border-width:0 2.5px 2.5px 0;transform:translateY(-40%) rotate(45deg)}
 .hero-cta{display:grid;gap:12px;max-width:440px;margin-top:20px}
+.offer{max-width:440px;background:var(--paper);border:2px solid var(--accent);border-radius:10px;padding:12px 16px;font-size:.92rem;line-height:1.7}
+.offer p{margin:0}
+.offer .offer-title{font-weight:700;color:#A94F36}
+.offer strong{font-size:1.25rem;color:var(--green)}
+.offer .offer-cond{font-size:.8rem;color:var(--muted)}
+.cta-note{margin:0;font-size:.85rem;color:var(--muted);line-height:1.7}
 .hero-photo{margin-top:32px}
 .hero-photo img{border-radius:12px;width:100%}
 .hero-photo figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}
@@ -224,10 +230,21 @@ main section[hidden]{display:none}
 <header class="hero">
   <div class="wrap">
     <div>
-      <span class="place">宮古島・伊良部島｜ご自宅・店舗・カフェへ出張</span>
+      <span class="place">宮古島・伊良部島｜個人のお店・事業の方へ</span>
       <h1>デジタルの相談から設定、自動化までを<br>あなたのお家で</h1>
-      <p class="copy">宮古島で個人のお店や事業をしている方へ。パスワード・写真・メールの「ごちゃごちゃ」から、個人事業主の予約・スプレッドシート管理まで。毎月のスマホ代の見直し（格安SIM相談・設定）も、あなたのスマホやPCを一緒に見ながら、片付けを進めます。</p>
+      <p class="copy">予約や顧客の管理、パスワードや写真の整理を、画面を一緒に見ながら片付ける出張サポートです。</p>
+      <ul class="points">
+        <li>予約と顧客の情報を、ひと目で確認できる状態を目指します</li>
+        <li>くり返しの作業は、小さな自動化で手間を減らすことを目指します</li>
+        <li>ご自宅・店舗・カフェへ。宮古島・伊良部島内は出張費無料</li>
+      </ul>
+      <div class="offer">
+        <p class="offer-title">初期モニター（若干名）</p>
+        <p>② まるごと整理＋AI時短体験プラン（90分）<br>通常13,200円 → <strong>6,600円（税込）</strong></p>
+        <p class="offer-cond">条件：簡単なアンケートと、匿名での事例掲載へのご協力</p>
+      </div>
       <div class="hero-cta">
+        <p class="cta-note">公式LINEで、ご希望の日時と「今いちばんスッキリさせたいこと」をお送りください。</p>
         <a class="btn btn-line" href="https://lin.ee/PV8Aav0">まずは相談してみる（LINE）</a>
       </div>
     </div>
