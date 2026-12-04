@@ -199,10 +199,11 @@ footer{background:var(--green);color:#fff;padding:60px 0 120px;text-align:center
 footer h2{color:#fff;font-size:1.25rem}
 footer .btns{display:grid;gap:14px;max-width:440px;margin:26px auto 0}
 footer .btn-sub{background:transparent;color:#fff;border-color:#fff}
+footer .btn-main{background:#fff;color:var(--green)}
 footer small{display:block;margin-top:32px;opacity:.7;font-size:.78rem}
 
 /* sticky CTA (mobile only) */
-.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,253,248,.97);border-top:1px solid var(--border)}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,253,248,.97);border-top:1px solid var(--border)}
 .sticky .btn{min-height:48px;padding:8px 6px;font-size:.88rem;border-radius:8px}
 @media(min-width:768px){
   .sticky{display:none}
@@ -247,7 +248,8 @@ main section[hidden]{display:none}
         <p class="offer-cond">条件：簡単なアンケートと、匿名での事例掲載へのご協力</p>
       </div>
       <div class="hero-cta">
-        <p class="cta-note">公式LINEで、ご希望の日時と「今いちばんスッキリさせたいこと」をお送りください。</p>
+        <a class="btn btn-main" href="https://reserva.be/komettorent2024">予約ページで日時を選ぶ</a>
+        <p class="cta-note">予約ページ（レンタカーと共通）では、デジタル相談のメニューをお選びください。お申し込みは仮予約で、承認のお知らせをもって確定します。ご相談は公式LINEへどうぞ。</p>
         <a class="btn btn-line" href="https://lin.ee/PV8Aav0">まずは相談してみる（LINE）</a>
       </div>
     </div>
@@ -562,15 +564,17 @@ main section[hidden]{display:none}
   <div class="wrap">
     <h2>まずは、お気軽にご相談ください</h2>
     <p>「スマホの中がぐちゃぐちゃで恥ずかしい」「予約や表の管理が追いついていない」という方こそ大歓迎です。<br>
-    公式LINEより、ご希望の日時と「今一番スッキリさせたいこと」をお送りください。</p>
+    日時が決まっている方は予約ページへ（お申し込みは仮予約で、承認のお知らせをもって確定します）。ご相談は公式LINEへ、「今一番スッキリさせたいこと」をお送りください。</p>
     <div class="btns">
-      <a class="btn btn-line" href="https://lin.ee/PV8Aav0">LINEで相談・予約する</a>    </div>
+      <a class="btn btn-main" href="https://reserva.be/komettorent2024">予約ページで日時を選ぶ</a>
+      <a class="btn btn-line" href="https://lin.ee/PV8Aav0">LINEで相談する</a>    </div>
     <small>&copy; 宮古島出張デジタル相談サポート</small>
   </div>
 </footer>
 
 <!-- スマホ用の追従CTAバー（768px以上では非表示） -->
 <nav class="sticky" aria-label="お申し込み">
+  <a class="btn btn-main" href="https://reserva.be/komettorent2024">予約ページへ</a>
   <a class="btn btn-line" href="https://lin.ee/PV8Aav0">LINEで相談する</a></nav>
 
 <script>
